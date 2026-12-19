@@ -30,10 +30,10 @@ public class sbTask10 {
 
         double average = sum / 3.0;
 
-        StringBuilder sb = new StringBuilder();
-        sb.append("===== STUDENT REPORT =====\n");
+        StringBuilder reportBuilder = new StringBuilder();
+        reportBuilder.append("===== STUDENT REPORT =====\n");
         for (int i = 0; i < 3; i++) {
-            sb.append(i + 1)
+            reportBuilder.append(i + 1)
                     .append(". ")
                     .append(names[i])
                     .append(" | Age: ")
@@ -42,9 +42,9 @@ public class sbTask10 {
                     .append(grades[i])
                     .append("\n");
         }
-        sb.append("\nAverage grade: ").append(String.format("%.2f", average));
+        reportBuilder.append("\nAverage grade: ").append(String.format("%.2f", average));
 
-        String report = sb.toString();
+        String report = reportBuilder.toString();
         System.out.println(report);
     }
 }

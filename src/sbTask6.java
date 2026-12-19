@@ -5,16 +5,16 @@ public class sbTask6 {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter n: ");
         int n = scanner.nextInt();
-        StringBuilder sb5 = new StringBuilder();
+        StringBuilder result = new StringBuilder();
         if (n < 1) {
-            System.out.println("Invalid number!");
+            System.out.println("Invalid number.");
         } else {
             for (int i = 1; i <= n; i++) {
-                sb5.append(i);
+                result.append(i);
                 if (i != n)
-                    sb5.append(", ");
+                    result.append(", ");
             }
-            System.out.println(sb5);
+            System.out.println("Result: " + result);
         }
     }
 }

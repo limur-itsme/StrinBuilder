@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class sbTask9 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        StringBuilder sb = new StringBuilder("Hello");
+        StringBuilder editorText = new StringBuilder("Hello");
         int choice = 0;
 
         while (choice != 6) {
@@ -21,17 +21,17 @@ public class sbTask9 {
             if (choice == 1) {
                 System.out.print("Enter text to append: ");
                 String text = scanner.nextLine();
-                sb.append(text);
-                System.out.println("Updated text: " + sb);
+                editorText.append(text);
+                System.out.println("Updated text: " + editorText);
             } else if (choice == 2) {
                 System.out.print("Enter position: ");
                 int pos = scanner.nextInt();
                 scanner.nextLine();
-                if (pos >= 0 && pos <= sb.length()) {
+                if (pos >= 0 && pos <= editorText.length()) {
                     System.out.print("Enter text to insert: ");
                     String text = scanner.nextLine();
-                    sb.insert(pos, text);
-                    System.out.println("Updated text: " + sb);
+                    editorText.insert(pos, text);
+                    System.out.println("Updated text: " + editorText);
                 } else {
                     System.out.println("Invalid index!");
                 }
@@ -39,17 +39,17 @@ public class sbTask9 {
                 System.out.print("Enter index to delete: ");
                 int index = scanner.nextInt();
                 scanner.nextLine();
-                if (index >= 0 && index < sb.length()) {
-                    sb.deleteCharAt(index);
-                    System.out.println("Updated text: " + sb);
+                if (index >= 0 && index < editorText.length()) {
+                    editorText.deleteCharAt(index);
+                    System.out.println("Updated text: " + editorText);
                 } else {
                     System.out.println("Invalid index!");
                 }
             } else if (choice == 4) {
-                sb.reverse();
-                System.out.println("Updated text: " + sb);
+                editorText.reverse();
+                System.out.println("Updated text: " + editorText);
             } else if (choice == 5) {
-                System.out.println("Current text: " + sb);
+                System.out.println("Current text: " + editorText);
             } else if (choice == 6) {
                 System.out.println("Exiting...");
             } else {
